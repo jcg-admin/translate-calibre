@@ -1,0 +1,12 @@
+[submodule "arc42-by-example-3ed-traduccion"]
+	path = arc42-by-example-3ed-traduccion
+	url = https://github.com/jcg-admin/arc42-by-example-3ed-traduccion.git
+[submodule "basiswissen-softwarearchitekten-traduccion"]
+	path = basiswissen-softwarearchitekten-traduccion
+	url = https://github.com/jcg-admin/basiswissen-softwarearchitekten-traduccion.git
+[submodule "mastering-requirements-process-3ed-traduccion"]
+	path = mastering-requirements-process-3ed-traduccion
+	url = https://github.com/jcg-admin/mastering-requirements-process-3ed-traduccion.git
+[submodule "qemu-kvm-traduccion"]
+	path = qemu-kvm-traduccion
+	url = https://github.com/jcg-admin/qemu-kvm-traduccion.git

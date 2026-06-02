@@ -1,0 +1,17 @@
+# Artefactos de entorno
+.cache/
+.config/
+.local/
+.npm/
+.npm-global/
+.npmrc
+.wget-hsts
+.bash_history
+.python_history
+
+# Artefactos comunes de traduccion / build
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
